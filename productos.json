@@ -1,0 +1,38 @@
+[
+    {
+      "id": 1,
+      "title": "Camiseta básica",
+      "description": "Camiseta de algodón, cómoda.",
+      "price": 1500,
+      "img": "img/producto1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Mochila urbana",
+      "description": "Resistente e ideal para la ciudad.",
+      "price": 4200,
+      "img": "img/producto2.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Auriculares",
+      "description": "Buena calidad de sonido.",
+      "price": 3200,
+      "img": "img/producto3.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Termo de mate",
+      "description": "Mantiene la temperatura por horas.",
+      "price": 2500,
+      "img": "img/producto4.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Celular económico",
+      "description": "Excelente relación calidad/precio.",
+      "price": 25000,
+      "img": "img/producto5.jpg"
+    }
+  ]
+  

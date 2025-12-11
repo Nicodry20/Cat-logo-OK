@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Catálogo Express</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Modal PIN -->
+  <div id="pin-modal" class="modal">
+    <div class="modal-content small-modal">
+      <h3>Acceso</h3>
+      <p>Ingresá tu PIN:</p>
+      <input type="password" id="pin-input" placeholder="PIN">
+      <button id="pin-submit" class="primary">Ingresar</button>
+      <p id="pin-error" class="small"></p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Catálogo Express</h1>
+      <nav>
+        <button class="nav-btn" data-target="home">Inicio</button>
+        <button class="nav-btn" data-target="catalogo">Catálogo</button>
+        <button class="nav-btn" data-target="carrito">Carrito (<span id="cart-count">0</span>)</button>
+        <button class="nav-btn" data-target="contacto">Contacto</button>
+        <button id="admin-btn" class="nav-btn hidden" data-target="admin">Admin</button>
+        <button id="logout-btn" class="nav-btn hidden">Cerrar sesión</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HOME -->
+    <section id="home" class="section active">
+      <h2>Bienvenido a Catálogo Express</h2>
+      <button id="go-catalogo" class="primary">Ver catálogo</button>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section id="catalogo" class="section">
+      <h2>Catálogo</h2>
+      <div id="product-grid" class="grid"></div>
+    </section>
+
+    <!-- CARRITO -->
+    <section id="carrito" class="section">
+      <h2>Carrito</h2>
+      <div id="cart-container"></div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+      <h2>Contacto</h2>
+      <form id="contact-form" class="form">
+        <label>Nombre <input type="text" name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Mensaje <textarea name="message" rows="4" required></textarea></label>
+        <button class="primary">Enviar</button>
+        <p id="contact-status"></p>
+      </form>
+    </section>
+
+    <!-- ADMIN -->
+    <section id="admin" class="section">
+      <h2>Panel Administrador</h2>
+
+      <h3>Agregar nuevo producto</h3>
+      <form id="add-product-form" class="form admin-form">
+        <label>Título <input id="new-title"></label>
+        <label>Descripción <input id="new-desc"></label>
+        <label>Precio <input id="new-price" type="number"></label>
+        <label>URL Imagen <input id="new-img"></label>
+        <button type="submit" class="primary">Agregar producto</button>
+      </form>
+
+      <h3>Productos existentes</h3>
+      <div id="admin-product-list"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; Catálogo Express</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
